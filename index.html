@@ -1599,6 +1599,84 @@ main .dem .dt.dt h3{font-size:24px!important;font-weight:600!important;line-heig
 .porpan #apps .pan{padding-top:102px!important}.porpan #clientes .pan{padding-top:122px}.porpan .nosfaq #nosotros{padding-top:calc(124px / var(--z,1))!important}
 .porpan #hablemos .pan{min-height:calc(100svh - var(--pie,0px));padding:112px 0 22px}.porpan #hablemos .wrap.wrap{width:min(calc(1240px / var(--z,1)),100% - 48px);max-width:none}.porpan .pan:has(>.tri){padding:112px 0 calc(66px + var(--ck,0px))}.porpan footer{scroll-snap-align:none;padding:22px 0 calc(16px + var(--ck,0px))}
 .porpan footer ul{gap:0}.porpan footer h4{margin-bottom:4px}.porpan footer :is(a,.link-legal){min-height:26px;font-size:15px}.porpan footer .copy{margin-top:10px!important;padding-top:8px!important}.porpan #hablemos .wa-f{min-height:120px}
+/* ronda 17: SOLO celular (html.porcel) — cada sección, una pantalla entera */
+html.porcel{overflow:hidden;height:100%}
+html.porcel body{height:100svh;height:100dvh;overflow-x:hidden;overflow-y:auto;scroll-snap-type:y mandatory;scroll-padding:0;scroll-behavior:smooth;overscroll-behavior:none}
+@media (prefers-reduced-motion:reduce){html.porcel body{scroll-behavior:auto}}
+.porcel main{margin-top:calc(-1*var(--alb,70px))}
+.porcel main :is(section,.wrap.wrap,.pan,.pan-i),.porcel footer,.porcel footer .wrap{padding-block:0!important;margin-block:0!important}
+.porcel main [id],.porcel .mz{scroll-margin:0!important}
+.seccel{box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;width:100%;min-width:0;min-height:100svh;min-height:100dvh;padding:calc(var(--alb,70px) + 14px) 0 16px;scroll-snap-align:start;scroll-snap-stop:always}
+.seccel-i{width:100%;min-width:0;zoom:var(--z,1)}
+.porcel :is(.fichas,.mos,.cs-duo,.hb,#demos>.wrap,.fq){display:block!important}
+.porcel .seccel-i>*{margin-block:0}
+/* portada */
+.porcel #inicio .lema2{margin:0}.porcel main h1.titular.titular{font-size:clamp(27px,8vw,34px)!important;line-height:1.1!important;padding:0;margin:0!important}
+.porcel #inicio .bajada{font-size:15.5px;line-height:1.4;margin:10px auto 0}.porcel #inicio .ctas{margin:4px 0 0}
+.porcel .portada .pe.pe.pe{height:clamp(210px,calc(100dvh - 396px),440px)!important;margin:6px 0 0!important}
+.porcel #inicio .pe-r{margin-top:10px;gap:4px 14px}
+/* planes */
+.porcel #apps .lado:not(.pie-f){margin-bottom:10px!important}.porcel #apps .std-firma .ls{font-size:36px}
+.porcel #apps .ficha .f-cab{min-height:0!important;padding-block:9px!important}.porcel #apps .f-nom{font-size:30px}.porcel #apps .f-rub{font-size:14px;margin-top:0}
+.porcel #apps .f-cuerpo{padding-block:12px 14px}.porcel #apps .f-lista li{font-size:14.5px;line-height:1.3;padding-block:2px;margin-block:0}
+.porcel #apps .valor{margin-top:8px}.porcel #apps .planes li{padding-block:6px}.porcel #apps .pl-p b s{display:inline;margin-right:6px}
+.porcel #apps .per-n{margin-top:6px}.porcel #apps .cpb{margin-block:0!important;min-height:38px}.porcel #apps .f-btn{margin-top:2px;min-height:46px}
+.porcel #zalvia{margin-top:22px!important}.porcel #apps .pie-f{margin-top:22px!important}
+/* demostraciones */
+.porcel .dem{gap:12px!important;margin:0!important}.porcel .dm.dm{width:min(100%,max(262px,calc(100dvh - 366px)));margin-inline:auto;max-height:none}
+.porcel main .dem .dt .dt-app{margin-bottom:10px!important;gap:0}.porcel .dt .dt-app b{font-size:38px}
+.porcel main .dem .dt.dt h3{font-size:21px!important}.porcel main .dem .dt>p:not(.dt-app){font-size:15.5px;line-height:1.38;margin-top:5px}
+.porcel main .dem .dt ol{margin-block:9px 11px}.porcel main .dem .dt ol li{padding-block:4px;font-size:15px}
+.porcel .dem-p{position:relative;margin-top:-46px!important;justify-content:flex-end}
+/* cómo funciona, tu negocio, tiempo */
+.porcel #comparacion.qb{margin:0!important}
+.porcel #tiempo .tit h2{font-size:26px;line-height:1.15}.porcel #ti{margin-top:12px}
+.porcel #tiempo .ti-b{margin:0}.porcel #tiempo .ti-f{margin-top:26px}
+/* studio */
+.porcel #studio .ig-b{margin-top:22px}.porcel .mz h3{margin-top:12px}
+.porcel #ezw{height:clamp(280px,calc(100dvh - 232px),560px)!important}
+.porcel main .mos :is(.z-mar,.z-aut,.z-app) .ez{height:clamp(300px,calc(100dvh - 210px),440px)!important}.porcel main .mos .z-app .ez.ez{height:clamp(230px,calc(100dvh - 350px),420px)!important}
+.porcel #ya-trabajan{margin-top:18px!important}.porcel #ya-trabajan .lg-f>p{font-size:23px!important}.porcel #ya-trabajan .cl-banda{margin-top:8px}
+/* casos */
+.porcel #clientes .tit p{font-size:15px;letter-spacing:-.01em;margin-top:0}.porcel .cs-top{position:relative;margin:10px 0 0!important}.porcel .cs-tabs{gap:6px}.porcel .cs-tab{min-height:38px;padding:0 13px;font-size:14.5px}
+.porcel .cs-nav{position:absolute;right:0;bottom:0;margin:0;gap:6px;font-size:14px}.porcel .cs-nav button{width:36px;height:36px;min-height:0}
+.porcel .cs-v .film{aspect-ratio:auto;height:clamp(220px,calc(100dvh - 306px),450px);max-height:none;margin-top:10px}.porcel .film-p{margin-top:8px;display:flex;align-items:center;gap:10px}.porcel .film-p>*{margin:0}
+.porcel .cs-lista{margin:0}.porcel .cl-nota{margin-top:16px!important;font-size:15.5px}
+/* nosotros, preguntas, hablemos, pie */
+.porcel .faq-lista{margin-top:8px}.porcel .faq-tabs{margin-top:8px;gap:0 14px}.porcel .faq-tab{min-height:36px}.porcel .faq-mas{margin-top:6px}
+.porcel #hablemos .wa-f{min-height:112px;padding-bottom:12px}.porcel .guia{margin:0!important}
+.porcel footer .pie-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px}.porcel footer .pie-grid>div:first-child{grid-column:1/-1}.porcel footer .copy{margin-top:24px}
+.porcel #apps .planes li{padding:6px 0!important;gap:4px;align-items:center}.porcel #apps .f-cuerpo{padding:10px 18px 12px!important}.porcel #apps .f-pie{gap:2px;padding-top:0}
+.porcel #aloia .f-lista,.porcel #celeria .f-lista{margin-bottom:4px!important}.porcel #apps .per-n{margin:4px 0 0}.porcel #apps .cpb{margin:0 auto 4px!important}.porcel #celeria .planes li:last-child .pl-n span{white-space:nowrap;font-size:13px!important}
+.porcel .mt1 .iso{top:7cqh}.porcel .mt1 .lgt{top:71cqh}
+.porcel .guia{border-radius:24px!important;padding:18px;gap:10px}.porcel .guia-c{grid-template-columns:1fr 1fr;gap:10px}.porcel .guia-c label:first-child{grid-column:1/-1}.porcel .guia-c input{padding-inline:11px}
+html.porcel.sinbot #mutb{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+.porcel #apps .planes.planes li{min-height:0!important;padding:7px 0!important}.porcel #apps :is(#aloia,#celeria) .f-cab{padding:9px 12px!important}
+.porcel #apps .per{margin-bottom:6px!important;padding:3px}.porcel #apps .per-n.per-n{min-height:0!important}
+.porcel #inicio .pe-k{padding:8px 0 0}.porcel #inicio .pe-k>span{font-size:13px!important;white-space:nowrap;letter-spacing:-.02em}.porcel #inicio .rl-m{min-height:0;height:38px;margin-top:-2px}
+.porcel main .dem .dt>a.boton{min-height:46px}
+.porcel #apps #aloia .planes .pl-n span{white-space:nowrap;font-size:13px!important}
+.porcel #clientes .tit.tit p{font-size:14.5px!important;letter-spacing:-.015em}.porcel #clientes .tit.tit p br{display:none}
+.porcel .mt1 .iso{top:5cqh;transform:scale(.84);transform-origin:50% 0}.porcel .mt1 .lgt{top:61cqh}
+.porcel .cs-items{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px 10px!important}
+.porcel .dm.dm{width:min(100%,max(250px,calc(100dvh - 402px)))}
+.porcel .mt6 .gn,.porcel .in5 .gn,.porcel .rg5 .gn{top:3.5cqh!important;scale:.72;transform-origin:50% 0}
+.porcel .rg5 .fls{scale:.84;translate:0 6cqh}.porcel .in5 .dos{scale:.84;translate:0 7cqh}.porcel .in5 .fcel{top:27cqh}
+.porcel .me1 svg{height:70cqh;width:auto;inset:0;top:-13cqh}
+.porcel .guia-c input{padding-inline:9px}.porcel .guia-c input::placeholder{font-size:12.5px;letter-spacing:-.02em}
+html.porcel.saltando body{scroll-behavior:auto}
+.porcel .dem-p.dem-p{width:fit-content;margin-left:auto!important}
+html.porcel body{scrollbar-width:none}html.porcel body::-webkit-scrollbar{display:none}
+/* aviso de cookies en una fila: no tapa la pantalla de atrás */
+.porcel .cookies{flex-wrap:nowrap;gap:10px;padding:8px 14px;justify-content:space-between}.porcel .cookies p{width:auto;flex:1;font-size:13px;line-height:1.3;margin:0}.porcel .cookies .link-legal{font-size:13px;min-height:0;padding:0}
+.porcel .cookies-b{width:auto;flex:none;gap:6px}.porcel .cookies-b .boton{flex:none;padding:0 13px;font-size:14px;min-height:42px}.porcel .cookies-b .boton::after{display:none}
+.porcel .seccel{padding-bottom:calc(14px + var(--ck,0px))}.porcel .portada .pe.pe.pe{height:clamp(190px,calc(100dvh - 396px - var(--ck,0px)),440px)!important}
+.porcel .dem-p .ej-l{font-size:13px}.porcel .dem-p{gap:7px}
+@media (max-width:384px){.porcel #celeria .planes li:last-child .pl-n span{white-space:normal}.porcel .dem-p .ej-l{font-size:12px;letter-spacing:-.02em}}
+@media (max-width:369px){.porcel #apps #aloia .planes .pl-n span{white-space:normal}}
+/* video de la portada: todo se ajusta al alto, nada cortado */
+.porcel .pe-fj>div{min-height:0}.porcel .pe-fj span{font-size:min(8cqw,9.5cqh);line-height:1.1}
+.porcel .pe-2{gap:5cqh}.porcel .pe-2 .pe-n{font-size:min(20cqw,26cqh)}.porcel .pe-2>div{gap:1cqh}.porcel .pe-2>div>span{font-size:min(15px,7cqh);line-height:1.25}
 </style></head>
 <body>
 <header class="barra">
@@ -2182,5 +2260,29 @@ var d=e.deltaY>0?1:-1,H=innerHeight,k=-1;P.forEach(function(p,i){if(p.getBoundin
 var a=P[k].getBoundingClientRect();if(d>0?a.bottom>H+4:a.top<-4)return;
 var y=d>0?(P[k+1]?P[k+1].getBoundingClientRect().top+scrollY:h.scrollHeight-H):(scrollY+H>h.scrollHeight-4&&a.top<-4?a.top+scrollY:P[k-1]?P[k-1].getBoundingClientRect().top+scrollY:0);
 e.preventDefault();lib=n+620;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})},{passive:false})})();</script>
+<script>(function(){/* solo celular: cada sección ocupa una pantalla; en computadora no hace nada */
+var h=document.documentElement,B=document.body,Q=function(s){return document.querySelector(s)},on=false,arm=[],an=0,al=0;
+/* cada fila es una pantalla; @ marca dónde se arma */
+var L=[['@#inicio .pan-i>.wrap'],['#apps .lado:not(.pie-f)','@#aloia'],['@#celeria'],['.nota-cel','@#zalvia','#apps .pie-f'],['@.dem-a'],['@.dem-c','.dem-p'],['@#empezar .dosc'],['@#comparacion'],['@#tiempo .tit','#ti'],['@#tiempo .ti-b','#tiempo .ti-f','#tiempo .ti-a'],['@#studio .lado','#studio .ig-b'],['@#st-web'],['@#st-marca'],['@#st-auto'],['@#st-apps','#ya-trabajan'],['#clientes .tit','#clientes .cs-top','@.cs-v'],['@.cs-lista','.cl-nota'],['@#nosotros .nos'],['@#preguntas .fq'],['@.hb>div'],['@#guia'],['@footer>.wrap']];
+function arma(){L.forEach(function(f){var a=null,E=[];f.forEach(function(s){var q=s.charAt(0)==='@',e=Q(q?s.slice(1):s);if(e){E.push(e);if(q)a=e}});if(!a)return;
+var p=document.createElement('div'),i=document.createElement('div');p.className='seccel';i.className='seccel-i';p.appendChild(i);a.parentNode.insertBefore(p,a);
+E.forEach(function(e){var c=document.createComment('');e.parentNode.insertBefore(c,e);i.appendChild(e);arm.push([c,e])});arm.push([null,p])})}
+function desarma(){arm.forEach(function(x){if(x[0]){x[0].parentNode.replaceChild(x[1],x[0])}});arm.forEach(function(x){if(!x[0])x[1].remove()});arm=[]}
+function mide(){if(!on)return;var C=document.getElementById('cookies'),ck=C&&!C.hidden?C.offsetHeight:0,mi=B.clientHeight-ck<620?.64:.78;h.style.setProperty('--ck',ck+'px');var b=Q('.barra');if(b)h.style.setProperty('--alb',b.offsetHeight+'px');
+document.querySelectorAll('.seccel').forEach(function(p){var e=p.firstElementChild,s=getComputedStyle(p),l=B.clientHeight-parseFloat(s.paddingTop)-parseFloat(s.paddingBottom),z=1;e.style.setProperty('--z',1);
+while(z>mi&&e.getBoundingClientRect().height>l+1){z=Math.max(mi,z-.02);e.style.setProperty('--z',z)}})}
+function actual(){var P=document.querySelectorAll('.seccel'),k=0;P.forEach(function(p,i){if(p.getBoundingClientRect().top<=innerHeight*.5)k=i});return P[k]}
+function va(){var W=innerWidth,H=innerHeight;if(W===an&&H===al)return;var f=document.activeElement;if(on&&W===an&&f&&/INPUT|TEXTAREA|SELECT/.test(f.tagName))return;an=W;al=H;
+var si=W<700&&H>=480&&H>W;if(si!==on){on=si;if(si){arma();h.classList.add('porcel')}else{h.classList.remove('porcel');desarma()}}
+if(on){var q=actual();mide();if(q&&B.scrollTop>4)B.scrollTo({top:q.getBoundingClientRect().top+B.scrollTop,behavior:'instant'})}}
+/* el botón flotante solo aparece donde no tapa nada */
+function bot(){if(!on)return;var q=actual(),e=q&&q.firstElementChild;h.classList.toggle('sinbot',!e||e.getBoundingClientRect().bottom>q.getBoundingClientRect().bottom-78)}
+setInterval(bot,350);
+va();addEventListener('resize',va);addEventListener('load',function(){mide();if(!on)return;document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'});var e=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(e)setTimeout(function(){e.scrollIntoView({block:'start'})},80)});
+var K=document.getElementById('cookies');if(K)new MutationObserver(function(){if(on)setTimeout(mide,0)}).observe(K,{attributes:true,attributeFilter:['hidden']});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(mide);
+B.addEventListener('scroll',function(){if(on){dispatchEvent(new Event('scroll'));bot()}},{passive:true});
+document.addEventListener('click',function(e){if(on&&e.target.closest('.per button,.cs-tab,.cs-nav button,.faq-tab,summary,.faq-lista button,#z-abrir,.wt button'))setTimeout(mide,60)});
+})();</script>
 </body>
 </html>
